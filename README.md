@@ -1,1 +1,1 @@
-# my-first
+# Retail store inventory management
